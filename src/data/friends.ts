@@ -26,10 +26,10 @@ export const friendsData: FriendItem[] = [
 	},
 {
 		id: 2,
-		title: "七彩李子",
-		imgurl: "https://img.api.123472.xyz/download/BQACAgUAAyEGAASoGLS9AAICs2rogbXHHtYNT4b6uF-mj8EMBMd-AAIFIwACm8FAV_UaMG25vDpiPQQ.jpg",
-		desc: "会画画的好朋友",
-		siteurl: "https://b23.tv/9kU0qHM",
+		title: "爱吃可比克的鲸鱼",
+		imgurl: "https://img.123472.xyz/download/BQACAgUAAyEGAASoGLS9AAIDGGsTimI_KnJMNtDGwqxsdh2E3P9uAAJmIAACs4qYVKxdqbrWAynbPQQ.jpg",
+		desc: "自由软件爱好者",
+		siteurl: "https://224719.xyz/",
 		tags: ["friend"],
 	},
 ];
